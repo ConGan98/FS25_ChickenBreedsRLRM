@@ -15,7 +15,7 @@ All texts are in 9 languages: English, German, French, Italian, Spanish, Dutch, 
 > the colour of its legs and beak. The Buff Orpington and the Light Brahma are bigger birds and the Pekin is a
 > true bantam, each a model of its own size. Three breeds have parts of their own: the Light Brahma's feathered
 > legs and pea comb, the Pekin's booted feet and round body, and the Silver Laced Wyandotte's rose comb; see
-> [Breed looks](#breed-looks) and [Known limits](#known-limits-0300).
+> [Breed looks](#breed-looks) and [Known limits](#known-limits-0301).
 
 ## Requirements
 
@@ -238,7 +238,7 @@ models with the breed's plumage.
 
 A chicken in the livestock trailer wears its breed's plumage, in the base game's trailer pose.
 
-## Known limits (0.3.0.0)
+## Known limits (0.3.0.1)
 
 - Every breed is built on the base game's hen, rooster and chick, at its own size.
 - The Light Brahma's and the Pekin's chicks have bare legs.

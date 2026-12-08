@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0.1
+
+### Fixed
+- **Duck eyes:** every duck and drake has dark eyes again. The Pekin duck and drake had white eyes, and the other
+  breeds' eyes barely showed.
+- **A fleck by the duck's eye:** the small orange or yellow-green fleck just in front of each duck's eye is gone.
+- The duck store pictures show the new eyes.
+
 ## 0.3.0.0
 
 ### Added
