@@ -10,18 +10,22 @@ their own: see [Ducks, geese and turkeys](#ducks-geese-and-turkeys).
 
 All texts are in 9 languages: English, German, French, Italian, Spanish, Dutch, Polish, Portuguese and Russian.
 
+Prices are set for **RLRM 1.5**: every breed has its own meat and breeding values, real weights and growth
+curves; see [What the birds are worth](#what-the-birds-are-worth).
+
 > **The breeds are built on Giants' existing chicken models.** Every breed uses the base game's hen, rooster and
 > chick, repainted with the breed's own plumage: its colour, its barring, lacing or striped neck, its tail, and
 > the colour of its legs and beak. The Buff Orpington and the Light Brahma are bigger birds and the Pekin is a
 > true bantam, each a model of its own size. Three breeds have parts of their own: the Light Brahma's feathered
 > legs and pea comb, the Pekin's booted feet and round body, and the Silver Laced Wyandotte's rose comb; see
-> [Breed looks](#breed-looks) and [Known limits](#known-limits-0301).
+> [Breed looks](#breed-looks) and [Known limits](#known-limits-0310).
 
 ## Requirements
 
 - **[Realistic Livestock – Ritter (FS25_RealisticLivestockRM)](https://github.com/rittermod/FS25_RealisticLivestockRM)** — **required.**
   This pack is a bridge for RLRM and does nothing on its own. It lists RLRM as a required mod, so the
-  game's mod screen warns you if RLRM isn't turned on.
+  game's mod screen warns you if RLRM isn't turned on. The birds' weights, growth and values are set for
+  **RLRM 1.5** (1.5.0.0 or newer). With an older RLRM the prices won't match the tables below.
 
 ## Installation
 
@@ -33,6 +37,11 @@ All texts are in 9 languages: English, German, French, Italian, Spanish, Dutch, 
 After loading the mod for the first time, **refresh the animal dealer** so the new breeds show up in
 the buy list. Until the dealer is refreshed it will keep showing its old stock and the new breeds
 won't appear.
+
+### Updating from 0.3.0.1 or earlier
+Refresh the animal dealer again so its stock is made on the new growth curves. Birds you already have keep
+their weights and grow on the new curves from there. A hen, duck, goose or turkey hen is valued mostly on her
+breeding or her eggs, so her weight hardly changes what she's worth.
 
 ## Breeds in this pack
 
@@ -46,26 +55,28 @@ Each breed is available as a **hen** (female) and a **rooster** (male).
 </p>
 
 <!-- BEGIN breed table -->
-| Breed | Type | Coat | Size | Look | Hen / Rooster | Eggs a year | Laying from | Hatch | Feed | Buy → Sell (hen) |
-|-------|------|------|-----:|------|--------------:|------------:|------------:|:-----:|-----:|-----------------:|
-| Hybrid Brown Layer | commercial | red-brown, cream underneath | 90 % | — | 2 / 2.6 kg | 310 | 5 months | 3 (max 8) | 4.3 | 19 → 11.5 |
-| White Leghorn | commercial | white | 90 % | — | 2 / 2.7 kg | 280 | 5 months | 3 (max 8) | 4.1 | 21 → 12 |
-| Rhode Island Red | dual-purpose | mahogany red, black tail | 100 % | — | 2.9 / 3.8 kg | 250 | 6 months | 5 (max 11) | 6.4 | 28 → 23 |
-| Australorp | dual-purpose | black, green sheen | 100 % | — | 2.9 / 3.8 kg | 250 | 6 months | 6 (max 12) | 6.3 | 30 → 23 |
-| Light Sussex | dual-purpose | white, black-striped neck, black tail | 100 % | — | 3.2 / 4.1 kg | 240 | 6 months | 7 (max 13) | 6.9 | 33 → 26 |
-| Buff Orpington | dual-purpose | golden buff | 108 % | — | 3.6 / 4.5 kg | 180 | 7 months | 8 (max 14) | 7.9 | 41 → 30 |
-| Barred Plymouth Rock | dual-purpose | barred black and white | 100 % | — | 2.95 / 3.85 kg | 220 | 6 months | 6 (max 12) | 6.5 | 31 → 23 |
-| Cuckoo Marans | dual-purpose | cuckoo (grey barred) | 100 % | — | 3 / 3.6 kg | 180 | 6 months | 6 (max 12) | 6.6 | 37 → 24 |
-| Light Brahma | heavy | white, black-striped neck, black tail | 116 % | feathered feet, pea comb | 4.1 / 5.4 kg | 150 | 7 months | 7 (max 12) | 8.7 | 54 → 35 |
-| Silver Laced Wyandotte | dual-purpose | white laced with black | 100 % | rose comb | 2.7 / 3.6 kg | 200 | 6 months | 6 (max 12) | 6.1 | 36 → 21 |
-| Pekin Bantam | bantam | buff, black, white, lavender, black with white tips | 62 % | booted feet, round body | 0.68 / 0.79 kg | 120 small | 6 months | 5 (max 8) | 2.4 | 19 → 11 |
-| *RLRM chicken* | *base* | *white / brown* | *100 %* | *—* | *3.25 / 4.25 kg* | *260* | *6 months* | *5 (max 12)* | *7* | *30 → 25* |
+| Breed | Type | Coat | Size | Look | Hen / Rooster | Eggs a year | Laying from | Hatch | Feed | Meat value | Breeding value |
+|-------|------|------|-----:|------|--------------:|------------:|------------:|:-----:|-----:|-----------:|---------------:|
+| Hybrid Brown Layer | commercial | red-brown, cream underneath | 90 % | — | 2 / 2.6 kg | 310 | 5 months | 3 (max 8) | 4.3 | 1.3 / 2 | 21 / 22 |
+| White Leghorn | commercial | white | 90 % | — | 2 / 2.7 kg | 280 | 5 months | 3 (max 8) | 4.1 | 1.3 / 2.2 | 24 / 25 |
+| Rhode Island Red | dual-purpose | mahogany red, black tail | 100 % | — | 2.9 / 3.8 kg | 250 | 6 months | 5 (max 11) | 6.4 | 2.4 / 3.9 | 32 / 33 |
+| Australorp | dual-purpose | black, green sheen | 100 % | — | 2.9 / 3.8 kg | 250 | 6 months | 6 (max 12) | 6.3 | 2.4 / 3.9 | 34 / 34 |
+| Light Sussex | dual-purpose | white, black-striped neck, black tail | 100 % | — | 3.2 / 4.1 kg | 240 | 6 months | 7 (max 13) | 6.9 | 2.8 / 4.5 | 37 / 37 |
+| Buff Orpington | dual-purpose | golden buff | 108 % | — | 3.6 / 4.5 kg | 180 | 7 months | 8 (max 14) | 7.9 | 3.1 / 4.9 | 47 / 46 |
+| Barred Plymouth Rock | dual-purpose | barred black and white | 100 % | — | 2.95 / 3.85 kg | 220 | 6 months | 6 (max 12) | 6.5 | 2.5 / 4 | 36 / 36 |
+| Cuckoo Marans | dual-purpose | cuckoo (grey barred) | 100 % | — | 3 / 3.6 kg | 180 | 6 months | 6 (max 12) | 6.6 | 2.6 / 3.9 | 42 / 41 |
+| Light Brahma | heavy | white, black-striped neck, black tail | 116 % | feathered feet, pea comb | 4.1 / 5.4 kg | 150 | 7 months | 7 (max 12) | 8.7 | 3.7 / 6.1 | 61 / 62 |
+| Silver Laced Wyandotte | dual-purpose | white laced with black | 100 % | rose comb | 2.7 / 3.6 kg | 200 | 6 months | 6 (max 12) | 6.1 | 2.2 / 3.7 | 40 / 41 |
+| Pekin Bantam | bantam | buff, black, white, lavender, black with white tips | 62 % | booted feet, round body | 0.68 / 0.79 kg | 120 small | 6 months | 5 (max 8) | 2.4 | 1 / 1.5 | 22 / 21 |
+| *RLRM chicken* | *base* | *white / brown* | *100 %* | *—* | *2.4 / 2.9 kg* | *260* | *6 months* | *5 (max 12)* | *7* | *2 / 3* | *34 / 34.53* |
 <!-- END breed table -->
 
 Size is how big a grown bird of the breed looks, as a share of the base game's hen (see [Sizes](#sizes)).
-Weights are the grown hen's and rooster's. Eggs a year are a hen's at her best. Laying from is the age of her
-first egg; a bird looks grown from then (a rooster from the age he can first breed). Feed is how much a grown
-hen eats, on the same scale as RLRM's chicken (7). Prices are a grown hen's buying and selling price.
+Weights are the grown hen's and rooster's; chicks grow towards them on RLRM's chicken growth curve, sooner
+for the breeds that lay early and later for the heavy ones. Eggs a year are a hen's at her best. Laying from
+is the age of her first egg; a bird looks grown from then (a rooster from the age he can first breed). Feed is
+how much a grown hen eats, on the same scale as RLRM's chicken (7). The meat and breeding values are the
+hen's and the rooster's: see [What the birds are worth](#what-the-birds-are-worth).
 
 - **Commercial layers** (the Hybrid Brown Layer and the White Leghorn) are small, light birds that lay the most
   eggs on the least feed, from 5 months. They rarely sit on eggs, so their hatches are small, and a spent hen
@@ -88,21 +99,26 @@ Each breed comes as a female and a male: a **duck** and a **drake**, a **goose**
 </p>
 
 <!-- BEGIN fowl table -->
-| Breed | Type | Coat | Female / Male | Eggs a year | Laying from | Hatch | Feed | Buy → Sell (female) |
-|-------|------|------|--------------:|------------:|------------:|:-----:|-----:|--------------------:|
-| Pekin Duck | table and eggs | creamy white | 3.6 / 4.1 kg | 180 large | 6 months | 7 (max 12) | 8.3 | 32 → 27 |
-| Khaki Campbell | laying | duck khaki; drake khaki, bronze head and rump | 2 / 2.3 kg | 300 large | 5 months | 6 (max 10) | 4.9 | 24 → 13 |
-| Rouen Duck | table | duck brown pencilled; drake green head, white collar, claret breast, grey body | 4.1 / 4.5 kg | 90 large | 7 months | 9 (max 13) | 9.2 | 40 → 34 |
-| Cayuga Duck | table and eggs | black, green sheen | 3.2 / 3.6 kg | 130 large | 6 months | 9 (max 13) | 7.3 | 36 → 25 |
-| Embden Goose | table | white | 9 / 11.5 kg | 35 large | 10 months | 6 (max 10) | 14.3 | 70 → 63 |
-| Toulouse Goose | table | grey, white underneath | 8.2 / 9.5 kg | 35 large | 10 months | 5 (max 9) | 13.3 | 67 → 58 |
-| Chinese Goose | laying | brown and fawn, dark neck stripe | 4.5 / 5.4 kg | 60 large | 8 months | 7 (max 12) | 8 | 46 → 30 |
-| Pilgrim Goose | table | goose grey, white face; gander white | 6.3 / 7.2 kg | 35 large | 9 months | 6 (max 10) | 10.9 | 58 → 45 |
-| Broad Breasted White Turkey | table | white | 11 / 21 kg | 90 large | 7 months | 8 (max 12) | 21 | 110 → 86 |
-| Bronze Turkey | table | hen bronze, white-edged breast, barred wings; tom bronze-green sheen, barred wings, banded tail | 9 / 16 kg | 80 large | 7 months | 9 (max 14) | 15.8 | 92 → 69 |
-| Bourbon Red Turkey | table | chestnut red, white wings and tail | 8.2 / 15 kg | 100 large | 7 months | 10 (max 15) | 14 | 83 → 60 |
-| Narragansett Turkey | table | steel grey, black and white | 8.2 / 15 kg | 90 large | 7 months | 10 (max 15) | 14 | 83 → 60 |
+| Breed | Type | Coat | Female / Male | Eggs a year | Laying from | Hatch | Feed | Meat value | Breeding value |
+|-------|------|------|--------------:|------------:|------------:|:-----:|-----:|-----------:|---------------:|
+| Pekin Duck | table and eggs | creamy white | 3.6 / 4.1 kg | 180 large | 6 months | 7 (max 12) | 8.3 | 8.1 / 10 | 36 / 34 |
+| Khaki Campbell | laying | duck khaki; drake khaki, bronze head and rump | 2 / 2.3 kg | 300 large | 5 months | 6 (max 10) | 4.9 | 3.6 / 4.7 | 27 / 25 |
+| Rouen Duck | table | duck brown pencilled; drake green head, white collar, claret breast, grey body | 4.1 / 4.5 kg | 90 large | 7 months | 9 (max 13) | 9.2 | 9.8 / 12 | 46 / 43 |
+| Cayuga Duck | table and eggs | black, green sheen | 3.2 / 3.6 kg | 130 large | 6 months | 9 (max 13) | 7.3 | 7.2 / 9.2 | 40 / 38 |
+| Embden Goose | table | white | 9 / 11.5 kg | 35 large | 10 months | 6 (max 10) | 14.3 | 36 / 52 | 79 / 80 |
+| Toulouse Goose | table | grey, white underneath | 8.2 / 9.5 kg | 35 large | 10 months | 5 (max 9) | 13.3 | 33 / 43 | 76 / 72 |
+| Chinese Goose | laying | brown and fawn, dark neck stripe | 4.5 / 5.4 kg | 60 large | 8 months | 7 (max 12) | 8 | 16 / 22 | 52 / 51 |
+| Pilgrim Goose | table | goose grey, white face; gander white | 6.3 / 7.2 kg | 35 large | 9 months | 6 (max 10) | 10.9 | 25 / 33 | 66 / 63 |
+| Broad Breasted White Turkey | table | white | 11 / 21 kg | 90 large | 7 months | 8 (max 12) | 21 | 34 / 73 | 125 / 154 |
+| Bronze Turkey | table | hen bronze, white-edged breast, barred wings; tom bronze-green sheen, barred wings, banded tail | 9 / 16 kg | 80 large | 7 months | 9 (max 14) | 15.8 | 21 / 42 | 105 / 124 |
+| Bourbon Red Turkey | table | chestnut red, white wings and tail | 8.2 / 15 kg | 100 large | 7 months | 10 (max 15) | 14 | 18 / 38 | 95 / 114 |
+| Narragansett Turkey | table | steel grey, black and white | 8.2 / 15 kg | 90 large | 7 months | 10 (max 15) | 14 | 18 / 38 | 95 / 114 |
 <!-- END fowl table -->
+
+The columns read as in the chicken table, for the female and the male. Ducks, geese and turkeys fetch more a
+kg than a chicken, and each kind grows at its own pace: a Pekin duckling is nearly grown at 7 weeks, a
+gosling grows fast but fills out until it is a year old, and the heritage turkeys grow more slowly than the
+Broad Breasted White.
 
 - **Pekin** – the big white table duck, calm and fast-growing. It lays well but rarely sits on its eggs.
 - **Khaki Campbell** – a small laying duck that lays more eggs than most hens. The drake has a dark bronze-green
@@ -130,8 +146,12 @@ the chick with its own beak, in each breed's down. Goslings and poults are a siz
 looks grown at 2–3 months, long before it first lays.
 
 **Breeding.** Each kind breeds only with its own kind. A duck's young need a drake, a goose's young need a gander,
-a turkey's young need a tom, and a rooster sires only chicks. A drake can father young until 6 years old, a gander
-until 10 and a tom until 5.
+a turkey's young need a tom, and a rooster sires only chicks. The same goes for artificial insemination: a duck
+takes only a drake's straw, a goose a gander's and a turkey a tom's, and a hen takes none of theirs. A drake can
+father young until 6 years old and a tom until 5. A gander can father young for as long as he lives.
+
+**Age.** RLRM gives every bird in the coop a chicken's lifespan: from 5 years old, each bird has about a one-in-three
+chance of dying each month, so very few live to 6.
 
 **Eggs.** Duck and turkey eggs are larger than a hen's, and a goose's much larger, so each egg adds more to the
 pallet.
@@ -141,6 +161,37 @@ the Chinese goose has its own high trumpet. A tom gobbles and a turkey hen cluck
 peep, more quietly than the grown birds. Each bird calls on its own from time to time, a little higher or lower each
 time; a tom calls less often than the hens, as a rooster does. Their feet patter as they walk and run, a step
 each time a foot comes down: the chicken's footsteps, which the base game's own chickens never play.
+
+## What the birds are worth
+
+RLRM 1.5 sells a bird for the higher of two values, and the dealer adds its markup when you buy:
+
+- **Meat value**: what the bird is worth at 6 months, sold for meat. A younger or lighter bird is worth less,
+  and after 6 months the value slides to half by 18 months: an old hen is a boiler. It follows RLRM's chicken a
+  kg (2 for its 1.8 kg hen at 6 months), times the breed's own factor: the commercial layers' carcass is worth
+  less, the heavy breeds' more. Ducks fetch twice a chicken's price a kg, turkeys 2½ times and geese 4 times.
+- **Breeding value**: what the bird is worth as breeding stock, a hen at 12 months and a rooster at 6 to 9
+  months. A hen keeps most of it until she is 3, then it falls away until she stops laying at 6. A rooster's
+  falls to a quarter by 2 years, and an old gander or tom then sells for meat. A breed keeps its old price next
+  to RLRM's own hen (34): a Light Brahma is worth nearly twice as much, a Hybrid Brown Layer two thirds as much.
+- **Eggs**: a laying hen can also sell for her next 12 months of eggs, when that is worth more than her
+  breeding. This is how the Hybrid Brown Layer and the Khaki Campbell sell: a year of their eggs is worth 40
+  to 47.
+
+RLRM also counts each bird's health and genetics. What an average, healthy bird sells for:
+
+| Bird | 1 month | 3 months | 6 months | 12 months | 2 years | 5 years |
+|------|--------:|---------:|---------:|----------:|--------:|--------:|
+| RLRM hen | 14 | 20 | 35 | 34 | 34 | 11 |
+| Hybrid Brown Layer hen | 25 | 31 | 40 | 41 | 35 | 7 |
+| Rhode Island Red hen | 17 | 23 | 33 | 33 | 33 | 10 |
+| Light Brahma hen | 13 | 28 | 63 | 61 | 57 | 19 |
+| Light Brahma rooster | 8 | 25 | 62 | 47 | 16 | 4 |
+| Pekin duck | 15 | 20 | 37 | 36 | 34 | 11 |
+| Embden goose | 16 | 36 | 81 | 79 | 74 | 24 |
+| Embden gander | 31 | 48 | 80 | 60 | 28 | 28 |
+| Bronze turkey hen | 22 | 47 | 108 | 105 | 99 | 33 |
+| Bronze tom | 30 | 60 | 124 | 93 | 31 | 24 |
 
 ## Eggs
 
@@ -238,7 +289,7 @@ models with the breed's plumage.
 
 A chicken in the livestock trailer wears its breed's plumage, in the base game's trailer pose.
 
-## Known limits (0.3.0.1)
+## Known limits (0.3.1.0)
 
 - Every breed is built on the base game's hen, rooster and chick, at its own size.
 - The Light Brahma's and the Pekin's chicks have bare legs.
@@ -258,6 +309,9 @@ A chicken in the livestock trailer wears its breed's plumage, in the base game's
 - A running duck's or goose's feet dip into the ground between steps.
 - When a duck, goose or turkey preens, the tip of its bill can dip into the ground for a moment.
 - A goose stops laying at 6 years, as every RLRM chicken does; real geese lay for longer.
+- RLRM treats every duck, goose and turkey as a chicken where it has no setting per breed. Each has a chicken's
+  lifespan (see Age above), the chicken's diseases (low- and high-path bird flu), the chicken's dealer ages, butcher
+  ages and herdsman wage, and a culled bird pays nothing, as a culled chicken doesn't.
 - A turkey poult is the base game's chick, a size bigger, in poult down: not a young turkey of its own.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.

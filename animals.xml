@@ -55,7 +55,8 @@
 	<animal type="CHICKEN">
 
 		<!-- ===== Hybrid Brown Layer | commercial | hen 2 kg, rooster 2.6 kg | 310 eggs a year | hatch 3 (max 8) | light size | coats: hybrid_brown ===== -->
-		<subType subType="CHICKEN_HYBRID_BROWN" fillTypeName="CHICKEN_HYBRID_BROWN" gender="female" minWeight="0.038" targetWeight="2.0" maxWeight="2.77" breed="HYBRID_BROWN">
+		<subType subType="CHICKEN_HYBRID_BROWN" fillTypeName="CHICKEN_HYBRID_BROWN" gender="female" minWeight="0.038" targetWeight="2.0" maxWeight="3.75" breed="HYBRID_BROWN">
+			<valueAnchor meat="1.3" herd="21"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="7" image="store/chickenHybridBrownChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_hybrid_brown</description>
@@ -75,6 +76,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="5" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.75" value="0.05"/><key ageMonth="1.5" value="0.21"/><key ageMonth="2.35" value="0.4"/><key ageMonth="3.1" value="0.56"/><key ageMonth="4.15" value="0.68"/><key ageMonth="5.35" value="0.76"/><key ageMonth="10" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="5" value="19"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="5" value="11.5"/></sellPrice>
@@ -88,7 +90,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="5" value="0"/><key ageMonth="5" value="1.79"/><key ageMonth="8" value="5.96"/><key ageMonth="24" value="5.96"/><key ageMonth="36" value="4.47"/><key ageMonth="60" value="2.09"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_HYBRID_BROWN" fillTypeName="ROOSTER_HYBRID_BROWN" gender="male" minWeight="0.042" targetWeight="2.6" maxWeight="3.36" breed="HYBRID_BROWN">
+		<subType subType="ROOSTER_HYBRID_BROWN" fillTypeName="ROOSTER_HYBRID_BROWN" gender="male" minWeight="0.042" targetWeight="2.6" maxWeight="4.93" breed="HYBRID_BROWN">
+			<valueHerd maleHerdScale="22"/>
+			<valueAnchor meat="2"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="7" image="store/chickenHybridBrownChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_hybrid_brown</description>
@@ -105,6 +109,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="5"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.75" value="0.06"/><key ageMonth="1.5" value="0.2"/><key ageMonth="2.35" value="0.39"/><key ageMonth="3.1" value="0.56"/><key ageMonth="3.85" value="0.73"/><key ageMonth="4.6" value="0.79"/><key ageMonth="10" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="5" value="19"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="5" value="11"/></sellPrice>
@@ -119,7 +124,8 @@
 		</subType>
 
 		<!-- ===== White Leghorn | commercial | hen 2 kg, rooster 2.7 kg | 280 eggs a year | hatch 3 (max 8) | light size | coats: leghorn_white ===== -->
-		<subType subType="CHICKEN_LEGHORN" fillTypeName="CHICKEN_LEGHORN" gender="female" minWeight="0.037" targetWeight="2.0" maxWeight="2.77" breed="LEGHORN">
+		<subType subType="CHICKEN_LEGHORN" fillTypeName="CHICKEN_LEGHORN" gender="female" minWeight="0.037" targetWeight="2.0" maxWeight="3.75" breed="LEGHORN">
+			<valueAnchor meat="1.3" herd="24"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="7" image="store/chickenLeghornChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_leghorn</description>
@@ -139,6 +145,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="5" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.75" value="0.05"/><key ageMonth="1.5" value="0.21"/><key ageMonth="2.35" value="0.4"/><key ageMonth="3.1" value="0.56"/><key ageMonth="4.15" value="0.68"/><key ageMonth="5.35" value="0.76"/><key ageMonth="10" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="5" value="21"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="5" value="12"/></sellPrice>
@@ -152,7 +159,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="5" value="0"/><key ageMonth="5" value="1.61"/><key ageMonth="8" value="5.38"/><key ageMonth="36" value="5.38"/><key ageMonth="48" value="4.3"/><key ageMonth="60" value="2.96"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_LEGHORN" fillTypeName="ROOSTER_LEGHORN" gender="male" minWeight="0.041" targetWeight="2.7" maxWeight="3.49" breed="LEGHORN">
+		<subType subType="ROOSTER_LEGHORN" fillTypeName="ROOSTER_LEGHORN" gender="male" minWeight="0.041" targetWeight="2.7" maxWeight="5.12" breed="LEGHORN">
+			<valueHerd maleHerdScale="25"/>
+			<valueAnchor meat="2.2"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="7" image="store/chickenLeghornChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_leghorn</description>
@@ -169,6 +178,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="5"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.75" value="0.06"/><key ageMonth="1.5" value="0.2"/><key ageMonth="2.35" value="0.39"/><key ageMonth="3.1" value="0.56"/><key ageMonth="3.85" value="0.73"/><key ageMonth="4.6" value="0.79"/><key ageMonth="10" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="5" value="22"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="5" value="12.5"/></sellPrice>
@@ -183,7 +193,8 @@
 		</subType>
 
 		<!-- ===== Rhode Island Red | dual-purpose | hen 2.9 kg, rooster 3.8 kg | 250 eggs a year | hatch 5 (max 11) | standard size | coats: rhode_island_red ===== -->
-		<subType subType="CHICKEN_RHODE_ISLAND_RED" fillTypeName="CHICKEN_RHODE_ISLAND_RED" gender="female" minWeight="0.04" targetWeight="2.9" maxWeight="4.02" breed="RHODE_ISLAND_RED">
+		<subType subType="CHICKEN_RHODE_ISLAND_RED" fillTypeName="CHICKEN_RHODE_ISLAND_RED" gender="female" minWeight="0.04" targetWeight="2.9" maxWeight="5.44" breed="RHODE_ISLAND_RED">
+			<valueAnchor meat="2.4" herd="32"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenRhodeIslandRedChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_rhode_island_red</description>
@@ -203,6 +214,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="28"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -216,7 +228,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.44"/><key ageMonth="9" value="4.81"/><key ageMonth="36" value="4.81"/><key ageMonth="48" value="4.09"/><key ageMonth="60" value="2.89"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_RHODE_ISLAND_RED" fillTypeName="ROOSTER_RHODE_ISLAND_RED" gender="male" minWeight="0.044" targetWeight="3.8" maxWeight="4.92" breed="RHODE_ISLAND_RED">
+		<subType subType="ROOSTER_RHODE_ISLAND_RED" fillTypeName="ROOSTER_RHODE_ISLAND_RED" gender="male" minWeight="0.044" targetWeight="3.8" maxWeight="7.21" breed="RHODE_ISLAND_RED">
+			<valueHerd maleHerdScale="33"/>
+			<valueAnchor meat="3.9"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenRhodeIslandRedChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_rhode_island_red</description>
@@ -233,6 +247,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="28"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -247,7 +262,8 @@
 		</subType>
 
 		<!-- ===== Australorp | dual-purpose | hen 2.9 kg, rooster 3.8 kg | 250 eggs a year | hatch 6 (max 12) | standard size | coats: australorp ===== -->
-		<subType subType="CHICKEN_AUSTRALORP" fillTypeName="CHICKEN_AUSTRALORP" gender="female" minWeight="0.04" targetWeight="2.9" maxWeight="4.02" breed="AUSTRALORP">
+		<subType subType="CHICKEN_AUSTRALORP" fillTypeName="CHICKEN_AUSTRALORP" gender="female" minWeight="0.04" targetWeight="2.9" maxWeight="5.44" breed="AUSTRALORP">
+			<valueAnchor meat="2.4" herd="34"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenAustralorpChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_australorp</description>
@@ -267,6 +283,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="30"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -280,7 +297,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.44"/><key ageMonth="9" value="4.81"/><key ageMonth="36" value="4.81"/><key ageMonth="48" value="4.09"/><key ageMonth="60" value="2.89"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_AUSTRALORP" fillTypeName="ROOSTER_AUSTRALORP" gender="male" minWeight="0.044" targetWeight="3.8" maxWeight="4.92" breed="AUSTRALORP">
+		<subType subType="ROOSTER_AUSTRALORP" fillTypeName="ROOSTER_AUSTRALORP" gender="male" minWeight="0.044" targetWeight="3.8" maxWeight="7.21" breed="AUSTRALORP">
+			<valueHerd maleHerdScale="34"/>
+			<valueAnchor meat="3.9"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenAustralorpChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_australorp</description>
@@ -297,6 +316,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="30"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -311,7 +331,8 @@
 		</subType>
 
 		<!-- ===== Light Sussex | dual-purpose | hen 3.2 kg, rooster 4.1 kg | 240 eggs a year | hatch 7 (max 13) | standard size | coats: light_sussex ===== -->
-		<subType subType="CHICKEN_LIGHT_SUSSEX" fillTypeName="CHICKEN_LIGHT_SUSSEX" gender="female" minWeight="0.041" targetWeight="3.2" maxWeight="4.43" breed="LIGHT_SUSSEX">
+		<subType subType="CHICKEN_LIGHT_SUSSEX" fillTypeName="CHICKEN_LIGHT_SUSSEX" gender="female" minWeight="0.041" targetWeight="3.2" maxWeight="6.0" breed="LIGHT_SUSSEX">
+			<valueAnchor meat="2.8" herd="37"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenLightSussexChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_light_sussex</description>
@@ -331,6 +352,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="33"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="26"/></sellPrice>
@@ -344,7 +366,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.39"/><key ageMonth="9" value="4.62"/><key ageMonth="36" value="4.62"/><key ageMonth="48" value="3.93"/><key ageMonth="60" value="2.77"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_LIGHT_SUSSEX" fillTypeName="ROOSTER_LIGHT_SUSSEX" gender="male" minWeight="0.045" targetWeight="4.1" maxWeight="5.31" breed="LIGHT_SUSSEX">
+		<subType subType="ROOSTER_LIGHT_SUSSEX" fillTypeName="ROOSTER_LIGHT_SUSSEX" gender="male" minWeight="0.045" targetWeight="4.1" maxWeight="7.78" breed="LIGHT_SUSSEX">
+			<valueHerd maleHerdScale="37"/>
+			<valueAnchor meat="4.5"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenLightSussexChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_light_sussex</description>
@@ -361,6 +385,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="32"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="25"/></sellPrice>
@@ -375,7 +400,8 @@
 		</subType>
 
 		<!-- ===== Buff Orpington | dual-purpose | hen 3.6 kg, rooster 4.5 kg | 180 eggs a year | hatch 8 (max 14) | heavy size | coats: buff_orpington ===== -->
-		<subType subType="CHICKEN_BUFF_ORPINGTON" fillTypeName="CHICKEN_BUFF_ORPINGTON" gender="female" minWeight="0.042" targetWeight="3.6" maxWeight="4.98" breed="BUFF_ORPINGTON">
+		<subType subType="CHICKEN_BUFF_ORPINGTON" fillTypeName="CHICKEN_BUFF_ORPINGTON" gender="female" minWeight="0.042" targetWeight="3.6" maxWeight="6.75" breed="BUFF_ORPINGTON">
+			<valueAnchor meat="3.1" herd="47"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="10" image="store/chickenBuffOrpingtonChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_buff_orpington</description>
@@ -395,6 +421,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.05" value="0.05"/><key ageMonth="2.1" value="0.21"/><key ageMonth="3.25" value="0.4"/><key ageMonth="4.3" value="0.56"/><key ageMonth="5.85" value="0.68"/><key ageMonth="7.45" value="0.76"/><key ageMonth="14" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="4"/><key ageMonth="7" value="41"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2.5"/><key ageMonth="7" value="30"/></sellPrice>
@@ -408,7 +435,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="1.04"/><key ageMonth="10" value="3.46"/><key ageMonth="36" value="3.46"/><key ageMonth="48" value="2.94"/><key ageMonth="60" value="2.08"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_BUFF_ORPINGTON" fillTypeName="ROOSTER_BUFF_ORPINGTON" gender="male" minWeight="0.046" targetWeight="4.5" maxWeight="5.82" breed="BUFF_ORPINGTON">
+		<subType subType="ROOSTER_BUFF_ORPINGTON" fillTypeName="ROOSTER_BUFF_ORPINGTON" gender="male" minWeight="0.046" targetWeight="4.5" maxWeight="8.53" breed="BUFF_ORPINGTON">
+			<valueHerd maleHerdScale="46"/>
+			<valueAnchor meat="4.9"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="10" image="store/chickenBuffOrpingtonChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_buff_orpington</description>
@@ -425,6 +454,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.05" value="0.06"/><key ageMonth="2.1" value="0.2"/><key ageMonth="3.25" value="0.39"/><key ageMonth="4.3" value="0.56"/><key ageMonth="5.35" value="0.73"/><key ageMonth="6.4" value="0.79"/><key ageMonth="14" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="4"/><key ageMonth="7" value="40"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2.5"/><key ageMonth="7" value="29"/></sellPrice>
@@ -439,7 +469,8 @@
 		</subType>
 
 		<!-- ===== Barred Plymouth Rock | dual-purpose | hen 2.95 kg, rooster 3.85 kg | 220 eggs a year | hatch 6 (max 12) | standard size | coats: barred_rock ===== -->
-		<subType subType="CHICKEN_BARRED_ROCK" fillTypeName="CHICKEN_BARRED_ROCK" gender="female" minWeight="0.04" targetWeight="2.95" maxWeight="4.08" breed="BARRED_ROCK">
+		<subType subType="CHICKEN_BARRED_ROCK" fillTypeName="CHICKEN_BARRED_ROCK" gender="female" minWeight="0.04" targetWeight="2.95" maxWeight="5.53" breed="BARRED_ROCK">
+			<valueAnchor meat="2.5" herd="36"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenBarredRockChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_barred_rock</description>
@@ -459,6 +490,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="31"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -472,7 +504,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.27"/><key ageMonth="9" value="4.23"/><key ageMonth="36" value="4.23"/><key ageMonth="48" value="3.6"/><key ageMonth="60" value="2.54"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_BARRED_ROCK" fillTypeName="ROOSTER_BARRED_ROCK" gender="male" minWeight="0.044" targetWeight="3.85" maxWeight="4.98" breed="BARRED_ROCK">
+		<subType subType="ROOSTER_BARRED_ROCK" fillTypeName="ROOSTER_BARRED_ROCK" gender="male" minWeight="0.044" targetWeight="3.85" maxWeight="7.3" breed="BARRED_ROCK">
+			<valueHerd maleHerdScale="36"/>
+			<valueAnchor meat="4"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenBarredRockChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_barred_rock</description>
@@ -489,6 +523,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="31"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -503,7 +538,8 @@
 		</subType>
 
 		<!-- ===== Cuckoo Marans | dual-purpose | hen 3 kg, rooster 3.6 kg | 180 eggs a year | hatch 6 (max 12) | standard size | coats: cuckoo_marans ===== -->
-		<subType subType="CHICKEN_CUCKOO_MARANS" fillTypeName="CHICKEN_CUCKOO_MARANS" gender="female" minWeight="0.041" targetWeight="3.0" maxWeight="4.15" breed="CUCKOO_MARANS">
+		<subType subType="CHICKEN_CUCKOO_MARANS" fillTypeName="CHICKEN_CUCKOO_MARANS" gender="female" minWeight="0.041" targetWeight="3.0" maxWeight="5.62" breed="CUCKOO_MARANS">
+			<valueAnchor meat="2.6" herd="42"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenCuckooMaransChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_cuckoo_marans</description>
@@ -523,6 +559,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="37"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="24"/></sellPrice>
@@ -536,7 +573,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.04"/><key ageMonth="9" value="3.46"/><key ageMonth="36" value="3.46"/><key ageMonth="48" value="2.94"/><key ageMonth="60" value="2.08"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_CUCKOO_MARANS" fillTypeName="ROOSTER_CUCKOO_MARANS" gender="male" minWeight="0.045" targetWeight="3.6" maxWeight="4.66" breed="CUCKOO_MARANS">
+		<subType subType="ROOSTER_CUCKOO_MARANS" fillTypeName="ROOSTER_CUCKOO_MARANS" gender="male" minWeight="0.045" targetWeight="3.6" maxWeight="6.83" breed="CUCKOO_MARANS">
+			<valueHerd maleHerdScale="41"/>
+			<valueAnchor meat="3.9"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenCuckooMaransChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_cuckoo_marans</description>
@@ -553,6 +592,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="36"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="23"/></sellPrice>
@@ -567,7 +607,8 @@
 		</subType>
 
 		<!-- ===== Light Brahma | heavy | hen 4.1 kg, rooster 5.4 kg | 150 eggs a year | hatch 7 (max 12) | giant size | coats: light_brahma ===== -->
-		<subType subType="CHICKEN_LIGHT_BRAHMA" fillTypeName="CHICKEN_LIGHT_BRAHMA" gender="female" minWeight="0.045" targetWeight="4.1" maxWeight="5.68" breed="LIGHT_BRAHMA">
+		<subType subType="CHICKEN_LIGHT_BRAHMA" fillTypeName="CHICKEN_LIGHT_BRAHMA" gender="female" minWeight="0.045" targetWeight="4.1" maxWeight="7.69" breed="LIGHT_BRAHMA">
+			<valueAnchor meat="3.7" herd="61"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="13" image="store/chickenLightBrahmaChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_light_brahma</description>
@@ -587,6 +628,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.05" value="0.05"/><key ageMonth="2.1" value="0.21"/><key ageMonth="3.25" value="0.4"/><key ageMonth="4.3" value="0.56"/><key ageMonth="5.85" value="0.68"/><key ageMonth="7.45" value="0.76"/><key ageMonth="14" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="5.5"/><key ageMonth="7" value="54"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="3"/><key ageMonth="7" value="35"/></sellPrice>
@@ -600,7 +642,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="0.86"/><key ageMonth="10" value="2.88"/><key ageMonth="36" value="2.88"/><key ageMonth="48" value="2.45"/><key ageMonth="60" value="1.73"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_LIGHT_BRAHMA" fillTypeName="ROOSTER_LIGHT_BRAHMA" gender="male" minWeight="0.05" targetWeight="5.4" maxWeight="6.99" breed="LIGHT_BRAHMA">
+		<subType subType="ROOSTER_LIGHT_BRAHMA" fillTypeName="ROOSTER_LIGHT_BRAHMA" gender="male" minWeight="0.05" targetWeight="5.4" maxWeight="10.24" breed="LIGHT_BRAHMA">
+			<valueHerd maleHerdScale="62"/>
+			<valueAnchor meat="6.1"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="13" image="store/chickenLightBrahmaChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_light_brahma</description>
@@ -617,6 +661,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.05" value="0.06"/><key ageMonth="2.1" value="0.2"/><key ageMonth="3.25" value="0.39"/><key ageMonth="4.3" value="0.56"/><key ageMonth="5.35" value="0.73"/><key ageMonth="6.4" value="0.79"/><key ageMonth="14" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="5.5"/><key ageMonth="7" value="54"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="3"/><key ageMonth="7" value="36"/></sellPrice>
@@ -631,7 +676,8 @@
 		</subType>
 
 		<!-- ===== Silver Laced Wyandotte | dual-purpose | hen 2.7 kg, rooster 3.6 kg | 200 eggs a year | hatch 6 (max 12) | standard size | coats: silver_laced_wyandotte ===== -->
-		<subType subType="CHICKEN_SILVER_LACED_WYANDOTTE" fillTypeName="CHICKEN_SILVER_LACED_WYANDOTTE" gender="female" minWeight="0.039" targetWeight="2.7" maxWeight="3.74" breed="SILVER_LACED_WYANDOTTE">
+		<subType subType="CHICKEN_SILVER_LACED_WYANDOTTE" fillTypeName="CHICKEN_SILVER_LACED_WYANDOTTE" gender="female" minWeight="0.039" targetWeight="2.7" maxWeight="5.06" breed="SILVER_LACED_WYANDOTTE">
+			<valueAnchor meat="2.2" herd="40"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenSilverLacedWyandotteChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_silver_laced_wyandotte</description>
@@ -651,6 +697,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="36"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1.5"/><key ageMonth="6" value="21"/></sellPrice>
@@ -664,7 +711,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.16"/><key ageMonth="9" value="3.85"/><key ageMonth="36" value="3.85"/><key ageMonth="48" value="3.27"/><key ageMonth="60" value="2.31"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_SILVER_LACED_WYANDOTTE" fillTypeName="ROOSTER_SILVER_LACED_WYANDOTTE" gender="male" minWeight="0.043" targetWeight="3.6" maxWeight="4.66" breed="SILVER_LACED_WYANDOTTE">
+		<subType subType="ROOSTER_SILVER_LACED_WYANDOTTE" fillTypeName="ROOSTER_SILVER_LACED_WYANDOTTE" gender="male" minWeight="0.043" targetWeight="3.6" maxWeight="6.83" breed="SILVER_LACED_WYANDOTTE">
+			<valueHerd maleHerdScale="41"/>
+			<valueAnchor meat="3.7"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="4" image="store/chickenSilverLacedWyandotteChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_silver_laced_wyandotte</description>
@@ -681,6 +730,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="36"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1.5"/><key ageMonth="6" value="22"/></sellPrice>
@@ -695,7 +745,8 @@
 		</subType>
 
 		<!-- ===== Pekin Bantam | bantam | hen 0.68 kg, rooster 0.79 kg | 120 eggs a year | hatch 5 (max 8) | bantam size | coats: pekin_buff, pekin_black, pekin_white, pekin_lavender, pekin_mottled ===== -->
-		<subType subType="CHICKEN_PEKIN" fillTypeName="CHICKEN_PEKIN" gender="female" minWeight="0.025" targetWeight="0.68" maxWeight="0.94" breed="PEKIN">
+		<subType subType="CHICKEN_PEKIN" fillTypeName="CHICKEN_PEKIN" gender="female" minWeight="0.025" targetWeight="0.68" maxWeight="1.28" breed="PEKIN">
+			<valueAnchor meat="1" herd="22"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="16" image="store/chickenPekinChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_pekin</description>
@@ -715,6 +766,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.05"/><key ageMonth="1.8" value="0.21"/><key ageMonth="2.8" value="0.4"/><key ageMonth="3.7" value="0.56"/><key ageMonth="5" value="0.68"/><key ageMonth="6.4" value="0.76"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="19"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="6" value="11"/></sellPrice>
@@ -728,7 +780,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="0.38"/><key ageMonth="9" value="1.27"/><key ageMonth="36" value="1.27"/><key ageMonth="48" value="1.08"/><key ageMonth="60" value="0.76"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="ROOSTER_PEKIN" fillTypeName="ROOSTER_PEKIN" gender="male" minWeight="0.028" targetWeight="0.79" maxWeight="1.02" breed="PEKIN">
+		<subType subType="ROOSTER_PEKIN" fillTypeName="ROOSTER_PEKIN" gender="male" minWeight="0.028" targetWeight="0.79" maxWeight="1.5" breed="PEKIN">
+			<valueHerd maleHerdScale="21"/>
+			<valueAnchor meat="1.5"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="16" image="store/chickenPekinChick.dds" canBeBought="true"><!-- chick -->
 					<description>$l10n_chickenbreed_desc_pekin</description>
@@ -745,6 +799,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.9" value="0.06"/><key ageMonth="1.8" value="0.2"/><key ageMonth="2.8" value="0.39"/><key ageMonth="3.7" value="0.56"/><key ageMonth="4.6" value="0.73"/><key ageMonth="5.5" value="0.79"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="18"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="6" value="10"/></sellPrice>
@@ -759,7 +814,8 @@
 		</subType>
 
 		<!-- ===== Pekin Duck | duck, table and eggs | duck 3.6 kg, drake 4.1 kg | 180 eggs a year | hatch 7 (max 12) | coats: pekin_duck, pekin_drake ===== -->
-		<subType subType="DUCK_PEKIN" fillTypeName="DUCK_PEKIN" gender="female" minWeight="0.055" targetWeight="3.6" maxWeight="4.98" breed="PEKIN_DUCK">
+		<subType subType="DUCK_PEKIN" fillTypeName="DUCK_PEKIN" gender="female" minWeight="0.055" targetWeight="3.6" maxWeight="6.75" breed="PEKIN_DUCK">
+			<valueAnchor meat="8.1" herd="36"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckPekinDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_pekin_duck</description>
@@ -779,6 +835,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.5" value="0.2"/><key ageMonth="1" value="0.52"/><key ageMonth="1.6" value="0.8"/><key ageMonth="3" value="0.94"/><key ageMonth="5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="32"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="27"/></sellPrice>
@@ -792,7 +849,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="1.3"/><key ageMonth="9" value="4.33"/><key ageMonth="24" value="4.33"/><key ageMonth="36" value="3.25"/><key ageMonth="60" value="1.95"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="DRAKE_PEKIN" fillTypeName="DRAKE_PEKIN" gender="male" minWeight="0.061" targetWeight="4.1" maxWeight="5.31" breed="PEKIN_DUCK">
+		<subType subType="DRAKE_PEKIN" fillTypeName="DRAKE_PEKIN" gender="male" minWeight="0.061" targetWeight="4.1" maxWeight="7.78" breed="PEKIN_DUCK">
+			<valueHerd maleHerdScale="34"/>
+			<valueAnchor meat="10"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckPekinDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_pekin_duck</description>
@@ -809,6 +868,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.5" value="0.2"/><key ageMonth="1" value="0.52"/><key ageMonth="1.6" value="0.8"/><key ageMonth="3" value="0.94"/><key ageMonth="5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3"/><key ageMonth="6" value="29"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="24"/></sellPrice>
@@ -823,7 +883,8 @@
 		</subType>
 
 		<!-- ===== Khaki Campbell | duck, laying | duck 2 kg, drake 2.3 kg | 300 eggs a year | hatch 6 (max 10) | coats: khaki_campbell_duck, khaki_campbell_drake ===== -->
-		<subType subType="DUCK_KHAKI_CAMPBELL" fillTypeName="DUCK_KHAKI_CAMPBELL" gender="female" minWeight="0.05" targetWeight="2.0" maxWeight="2.77" breed="KHAKI_CAMPBELL_DUCK">
+		<subType subType="DUCK_KHAKI_CAMPBELL" fillTypeName="DUCK_KHAKI_CAMPBELL" gender="female" minWeight="0.05" targetWeight="2.0" maxWeight="3.75" breed="KHAKI_CAMPBELL_DUCK">
+			<valueAnchor meat="3.6" herd="27"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckKhakiCampbellDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_khaki_campbell_duck</description>
@@ -843,6 +904,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="5" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.5" value="0.2"/><key ageMonth="1" value="0.52"/><key ageMonth="1.6" value="0.8"/><key ageMonth="3" value="0.94"/><key ageMonth="5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2.5"/><key ageMonth="5" value="24"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="5" value="13"/></sellPrice>
@@ -856,7 +918,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="5" value="0"/><key ageMonth="5" value="2.08"/><key ageMonth="8" value="6.92"/><key ageMonth="24" value="6.92"/><key ageMonth="36" value="5.19"/><key ageMonth="60" value="3.11"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="DRAKE_KHAKI_CAMPBELL" fillTypeName="DRAKE_KHAKI_CAMPBELL" gender="male" minWeight="0.055" targetWeight="2.3" maxWeight="2.98" breed="KHAKI_CAMPBELL_DUCK">
+		<subType subType="DRAKE_KHAKI_CAMPBELL" fillTypeName="DRAKE_KHAKI_CAMPBELL" gender="male" minWeight="0.055" targetWeight="2.3" maxWeight="4.36" breed="KHAKI_CAMPBELL_DUCK">
+			<valueHerd maleHerdScale="25"/>
+			<valueAnchor meat="4.7"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckKhakiCampbellDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_khaki_campbell_duck</description>
@@ -873,6 +937,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="5"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.5" value="0.2"/><key ageMonth="1" value="0.52"/><key ageMonth="1.6" value="0.8"/><key ageMonth="3" value="0.94"/><key ageMonth="5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="2"/><key ageMonth="5" value="22"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1"/><key ageMonth="5" value="11.5"/></sellPrice>
@@ -887,7 +952,8 @@
 		</subType>
 
 		<!-- ===== Rouen Duck | duck, table | duck 4.1 kg, drake 4.5 kg | 90 eggs a year | hatch 9 (max 13) | coats: rouen_duck, rouen_drake ===== -->
-		<subType subType="DUCK_ROUEN" fillTypeName="DUCK_ROUEN" gender="female" minWeight="0.058" targetWeight="4.1" maxWeight="5.68" breed="ROUEN_DUCK">
+		<subType subType="DUCK_ROUEN" fillTypeName="DUCK_ROUEN" gender="female" minWeight="0.058" targetWeight="4.1" maxWeight="7.69" breed="ROUEN_DUCK">
+			<valueAnchor meat="9.8" herd="46"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckRouenDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_rouen_duck</description>
@@ -907,6 +973,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.75" value="0.2"/><key ageMonth="1.5" value="0.52"/><key ageMonth="2.4" value="0.8"/><key ageMonth="4.5" value="0.94"/><key ageMonth="7.5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="4"/><key ageMonth="7" value="40"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2.5"/><key ageMonth="7" value="34"/></sellPrice>
@@ -920,7 +987,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="0.65"/><key ageMonth="10" value="2.16"/><key ageMonth="24" value="2.16"/><key ageMonth="36" value="1.62"/><key ageMonth="60" value="0.97"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="DRAKE_ROUEN" fillTypeName="DRAKE_ROUEN" gender="male" minWeight="0.064" targetWeight="4.5" maxWeight="5.82" breed="ROUEN_DUCK">
+		<subType subType="DRAKE_ROUEN" fillTypeName="DRAKE_ROUEN" gender="male" minWeight="0.064" targetWeight="4.5" maxWeight="8.53" breed="ROUEN_DUCK">
+			<valueHerd maleHerdScale="43"/>
+			<valueAnchor meat="12"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckRouenDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_rouen_duck</description>
@@ -937,6 +1006,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.75" value="0.2"/><key ageMonth="1.5" value="0.52"/><key ageMonth="2.4" value="0.8"/><key ageMonth="4.5" value="0.94"/><key ageMonth="7.5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="7" value="37"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2.5"/><key ageMonth="7" value="29"/></sellPrice>
@@ -951,7 +1021,8 @@
 		</subType>
 
 		<!-- ===== Cayuga Duck | duck, table and eggs | duck 3.2 kg, drake 3.6 kg | 130 eggs a year | hatch 9 (max 13) | coats: cayuga_duck, cayuga_drake ===== -->
-		<subType subType="DUCK_CAYUGA" fillTypeName="DUCK_CAYUGA" gender="female" minWeight="0.054" targetWeight="3.2" maxWeight="4.43" breed="CAYUGA_DUCK">
+		<subType subType="DUCK_CAYUGA" fillTypeName="DUCK_CAYUGA" gender="female" minWeight="0.054" targetWeight="3.2" maxWeight="6.0" breed="CAYUGA_DUCK">
+			<valueAnchor meat="7.2" herd="40"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckCayugaDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_cayuga_duck</description>
@@ -971,6 +1042,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="6" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.5" value="0.2"/><key ageMonth="1" value="0.52"/><key ageMonth="1.6" value="0.8"/><key ageMonth="3" value="0.94"/><key ageMonth="5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="36"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="6" value="25"/></sellPrice>
@@ -984,7 +1056,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="6" value="0"/><key ageMonth="6" value="0.9"/><key ageMonth="9" value="3.0"/><key ageMonth="24" value="3.0"/><key ageMonth="36" value="2.25"/><key ageMonth="60" value="1.35"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="DRAKE_CAYUGA" fillTypeName="DRAKE_CAYUGA" gender="male" minWeight="0.059" targetWeight="3.6" maxWeight="4.66" breed="CAYUGA_DUCK">
+		<subType subType="DRAKE_CAYUGA" fillTypeName="DRAKE_CAYUGA" gender="male" minWeight="0.059" targetWeight="3.6" maxWeight="6.83" breed="CAYUGA_DUCK">
+			<valueHerd maleHerdScale="38"/>
+			<valueAnchor meat="9.2"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="25" image="store/duckCayugaDuckling.dds" canBeBought="true"><!-- duckling -->
 					<description>$l10n_chickenbreed_desc_cayuga_duck</description>
@@ -1001,6 +1075,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="6"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="0.5" value="0.2"/><key ageMonth="1" value="0.52"/><key ageMonth="1.6" value="0.8"/><key ageMonth="3" value="0.94"/><key ageMonth="5" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="3.5"/><key ageMonth="6" value="33"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="1.5"/><key ageMonth="6" value="22"/></sellPrice>
@@ -1015,7 +1090,8 @@
 		</subType>
 
 		<!-- ===== Embden Goose | goose, table | goose 9 kg, gander 11.5 kg | 35 eggs a year | hatch 6 (max 10) | coats: embden_goose, embden_gander ===== -->
-		<subType subType="GOOSE_EMBDEN" fillTypeName="GOOSE_EMBDEN" gender="female" minWeight="0.11" targetWeight="9.0" maxWeight="12.46" breed="EMBDEN_GOOSE">
+		<subType subType="GOOSE_EMBDEN" fillTypeName="GOOSE_EMBDEN" gender="female" minWeight="0.11" targetWeight="9.0" maxWeight="16.88" breed="EMBDEN_GOOSE">
+			<valueAnchor meat="36" herd="79"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/gooseEmbdenGosling.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_embden_goose</description>
@@ -1035,6 +1111,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="10" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="7"/><key ageMonth="10" value="70"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="5"/><key ageMonth="10" value="63"/></sellPrice>
@@ -1048,7 +1125,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="10" value="0"/><key ageMonth="10" value="0.56"/><key ageMonth="13" value="1.88"/><key ageMonth="48" value="1.88"/><key ageMonth="54" value="1.69"/><key ageMonth="60" value="1.5"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="GANDER_EMBDEN" fillTypeName="GANDER_EMBDEN" gender="male" minWeight="0.121" targetWeight="11.5" maxWeight="14.88" breed="EMBDEN_GOOSE">
+		<subType subType="GANDER_EMBDEN" fillTypeName="GANDER_EMBDEN" gender="male" minWeight="0.121" targetWeight="11.5" maxWeight="21.81" breed="EMBDEN_GOOSE">
+			<valueHerd maleHerdScale="80"/>
+			<valueAnchor meat="52"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/gooseEmbdenGosling.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_embden_goose</description>
@@ -1065,6 +1144,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="10"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="7"/><key ageMonth="10" value="69"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="5"/><key ageMonth="10" value="61"/></sellPrice>
@@ -1079,7 +1159,8 @@
 		</subType>
 
 		<!-- ===== Toulouse Goose | goose, table | goose 8.2 kg, gander 9.5 kg | 35 eggs a year | hatch 5 (max 9) | coats: toulouse_goose, toulouse_gander ===== -->
-		<subType subType="GOOSE_TOULOUSE" fillTypeName="GOOSE_TOULOUSE" gender="female" minWeight="0.105" targetWeight="8.2" maxWeight="11.35" breed="TOULOUSE_GOOSE">
+		<subType subType="GOOSE_TOULOUSE" fillTypeName="GOOSE_TOULOUSE" gender="female" minWeight="0.105" targetWeight="8.2" maxWeight="15.38" breed="TOULOUSE_GOOSE">
+			<valueAnchor meat="33" herd="76"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/gooseToulouseGosling.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_toulouse_goose</description>
@@ -1099,6 +1180,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="10" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="6.5"/><key ageMonth="10" value="67"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="4.5"/><key ageMonth="10" value="58"/></sellPrice>
@@ -1112,7 +1194,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="10" value="0"/><key ageMonth="10" value="0.56"/><key ageMonth="13" value="1.88"/><key ageMonth="48" value="1.88"/><key ageMonth="54" value="1.69"/><key ageMonth="60" value="1.5"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="GANDER_TOULOUSE" fillTypeName="GANDER_TOULOUSE" gender="male" minWeight="0.116" targetWeight="9.5" maxWeight="12.29" breed="TOULOUSE_GOOSE">
+		<subType subType="GANDER_TOULOUSE" fillTypeName="GANDER_TOULOUSE" gender="male" minWeight="0.116" targetWeight="9.5" maxWeight="18.02" breed="TOULOUSE_GOOSE">
+			<valueHerd maleHerdScale="72"/>
+			<valueAnchor meat="43"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/gooseToulouseGosling.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_toulouse_goose</description>
@@ -1129,6 +1213,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="10"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="6.5"/><key ageMonth="10" value="63"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="4"/><key ageMonth="10" value="52"/></sellPrice>
@@ -1143,7 +1228,8 @@
 		</subType>
 
 		<!-- ===== Chinese Goose | goose, laying | goose 4.5 kg, gander 5.4 kg | 60 eggs a year | hatch 7 (max 12) | coats: chinese_goose, chinese_gander ===== -->
-		<subType subType="GOOSE_CHINESE" fillTypeName="GOOSE_CHINESE" gender="female" minWeight="0.09" targetWeight="4.5" maxWeight="6.23" breed="CHINESE_GOOSE">
+		<subType subType="GOOSE_CHINESE" fillTypeName="GOOSE_CHINESE" gender="female" minWeight="0.09" targetWeight="4.5" maxWeight="8.44" breed="CHINESE_GOOSE">
+			<valueAnchor meat="16" herd="52"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/gooseChineseGosling.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_chinese_goose</description>
@@ -1163,6 +1249,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="8" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="4.5"/><key ageMonth="8" value="46"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2.5"/><key ageMonth="8" value="30"/></sellPrice>
@@ -1176,7 +1263,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="8" value="0"/><key ageMonth="8" value="0.83"/><key ageMonth="11" value="2.77"/><key ageMonth="48" value="2.77"/><key ageMonth="54" value="2.49"/><key ageMonth="60" value="2.22"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="GANDER_CHINESE" fillTypeName="GANDER_CHINESE" gender="male" minWeight="0.099" targetWeight="5.4" maxWeight="6.99" breed="CHINESE_GOOSE">
+		<subType subType="GANDER_CHINESE" fillTypeName="GANDER_CHINESE" gender="male" minWeight="0.099" targetWeight="5.4" maxWeight="10.24" breed="CHINESE_GOOSE">
+			<valueHerd maleHerdScale="51"/>
+			<valueAnchor meat="22"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/gooseChineseGosling.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_chinese_goose</description>
@@ -1193,6 +1282,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="8"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="4.5"/><key ageMonth="8" value="44"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="2"/><key ageMonth="8" value="28"/></sellPrice>
@@ -1207,7 +1297,8 @@
 		</subType>
 
 		<!-- ===== Pilgrim Goose | goose, table | goose 6.3 kg, gander 7.2 kg | 35 eggs a year | hatch 6 (max 10) | coats: pilgrim_goose, pilgrim_gander ===== -->
-		<subType subType="GOOSE_PILGRIM" fillTypeName="GOOSE_PILGRIM" gender="female" minWeight="0.1" targetWeight="6.3" maxWeight="8.72" breed="PILGRIM_GOOSE">
+		<subType subType="GOOSE_PILGRIM" fillTypeName="GOOSE_PILGRIM" gender="female" minWeight="0.1" targetWeight="6.3" maxWeight="11.81" breed="PILGRIM_GOOSE">
+			<valueAnchor meat="25" herd="66"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/goosePilgrimGoslingGoose.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_pilgrim_goose</description>
@@ -1227,6 +1318,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="9" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="6"/><key ageMonth="9" value="58"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="3.5"/><key ageMonth="9" value="45"/></sellPrice>
@@ -1240,7 +1332,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="9" value="0"/><key ageMonth="9" value="0.53"/><key ageMonth="12" value="1.75"/><key ageMonth="48" value="1.75"/><key ageMonth="54" value="1.57"/><key ageMonth="60" value="1.4"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="GANDER_PILGRIM" fillTypeName="GANDER_PILGRIM" gender="male" minWeight="0.11" targetWeight="7.2" maxWeight="9.32" breed="PILGRIM_GOOSE">
+		<subType subType="GANDER_PILGRIM" fillTypeName="GANDER_PILGRIM" gender="male" minWeight="0.11" targetWeight="7.2" maxWeight="13.66" breed="PILGRIM_GOOSE">
+			<valueHerd maleHerdScale="63"/>
+			<valueAnchor meat="33"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="27" image="store/goosePilgrimGoslingGander.dds" canBeBought="true"><!-- gosling -->
 					<description>$l10n_chickenbreed_desc_pilgrim_goose</description>
@@ -1257,6 +1351,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="9"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.22"/><key ageMonth="2" value="0.55"/><key ageMonth="3" value="0.72"/><key ageMonth="5" value="0.86"/><key ageMonth="8" value="0.95"/><key ageMonth="12" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="5.5"/><key ageMonth="9" value="55"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="3"/><key ageMonth="9" value="40"/></sellPrice>
@@ -1271,7 +1366,8 @@
 		</subType>
 
 		<!-- ===== Broad Breasted White Turkey | turkey, table | hen 11 kg, tom 21 kg | 90 eggs a year | hatch 8 (max 12) | coats: broad_breasted_white_hen, broad_breasted_white_tom ===== -->
-		<subType subType="TURKEY_BROAD_BREASTED_WHITE" fillTypeName="TURKEY_BROAD_BREASTED_WHITE" gender="female" minWeight="0.06" targetWeight="11.0" maxWeight="15.23" breed="BROAD_BREASTED_WHITE_TURKEY">
+		<subType subType="TURKEY_BROAD_BREASTED_WHITE" fillTypeName="TURKEY_BROAD_BREASTED_WHITE" gender="female" minWeight="0.06" targetWeight="11.0" maxWeight="20.62" breed="BROAD_BREASTED_WHITE_TURKEY">
+			<valueAnchor meat="34" herd="125"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyBroadBreastedWhitePoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_broad_breasted_white_turkey</description>
@@ -1291,6 +1387,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.06"/><key ageMonth="2" value="0.22"/><key ageMonth="3" value="0.45"/><key ageMonth="4" value="0.7"/><key ageMonth="5" value="0.88"/><key ageMonth="6" value="0.95"/><key ageMonth="8" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="11"/><key ageMonth="7" value="110"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="7"/><key ageMonth="7" value="86"/></sellPrice>
@@ -1304,7 +1401,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="0.78"/><key ageMonth="10" value="2.6"/><key ageMonth="18" value="2.6"/><key ageMonth="30" value="1.82"/><key ageMonth="60" value="1.04"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="TOM_BROAD_BREASTED_WHITE" fillTypeName="TOM_BROAD_BREASTED_WHITE" gender="male" minWeight="0.066" targetWeight="21.0" maxWeight="27.18" breed="BROAD_BREASTED_WHITE_TURKEY">
+		<subType subType="TOM_BROAD_BREASTED_WHITE" fillTypeName="TOM_BROAD_BREASTED_WHITE" gender="male" minWeight="0.066" targetWeight="21.0" maxWeight="39.83" breed="BROAD_BREASTED_WHITE_TURKEY">
+			<valueHerd maleHerdScale="154"/>
+			<valueAnchor meat="73"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyBroadBreastedWhitePoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_broad_breasted_white_turkey</description>
@@ -1321,6 +1420,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1" value="0.06"/><key ageMonth="2" value="0.22"/><key ageMonth="3" value="0.45"/><key ageMonth="4" value="0.7"/><key ageMonth="5" value="0.88"/><key ageMonth="6" value="0.95"/><key ageMonth="8" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="13.5"/><key ageMonth="7" value="133"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="9.5"/><key ageMonth="7" value="121"/></sellPrice>
@@ -1335,7 +1435,8 @@
 		</subType>
 
 		<!-- ===== Bronze Turkey | turkey, table | hen 9 kg, tom 16 kg | 80 eggs a year | hatch 9 (max 14) | coats: bronze_hen, bronze_tom ===== -->
-		<subType subType="TURKEY_BRONZE" fillTypeName="TURKEY_BRONZE" gender="female" minWeight="0.058" targetWeight="9.0" maxWeight="12.46" breed="BRONZE_TURKEY">
+		<subType subType="TURKEY_BRONZE" fillTypeName="TURKEY_BRONZE" gender="female" minWeight="0.058" targetWeight="9.0" maxWeight="16.88" breed="BRONZE_TURKEY">
+			<valueAnchor meat="21" herd="105"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyBronzePoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_bronze_turkey</description>
@@ -1355,6 +1456,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.4" value="0.06"/><key ageMonth="2.8" value="0.22"/><key ageMonth="4.2" value="0.45"/><key ageMonth="5.6" value="0.7"/><key ageMonth="7" value="0.88"/><key ageMonth="8.4" value="0.95"/><key ageMonth="11.2" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="9"/><key ageMonth="7" value="92"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="5.5"/><key ageMonth="7" value="69"/></sellPrice>
@@ -1368,7 +1470,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="0.69"/><key ageMonth="10" value="2.31"/><key ageMonth="18" value="2.31"/><key ageMonth="30" value="1.62"/><key ageMonth="60" value="0.92"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="TOM_BRONZE" fillTypeName="TOM_BRONZE" gender="male" minWeight="0.064" targetWeight="16.0" maxWeight="20.71" breed="BRONZE_TURKEY">
+		<subType subType="TOM_BRONZE" fillTypeName="TOM_BRONZE" gender="male" minWeight="0.064" targetWeight="16.0" maxWeight="30.34" breed="BRONZE_TURKEY">
+			<valueHerd maleHerdScale="124"/>
+			<valueAnchor meat="42"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyBronzePoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_bronze_turkey</description>
@@ -1385,6 +1489,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.4" value="0.06"/><key ageMonth="2.8" value="0.22"/><key ageMonth="4.2" value="0.45"/><key ageMonth="5.6" value="0.7"/><key ageMonth="7" value="0.88"/><key ageMonth="8.4" value="0.95"/><key ageMonth="11.2" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="11"/><key ageMonth="7" value="108"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="7.5"/><key ageMonth="7" value="91"/></sellPrice>
@@ -1399,7 +1504,8 @@
 		</subType>
 
 		<!-- ===== Bourbon Red Turkey | turkey, table | hen 8.2 kg, tom 15 kg | 100 eggs a year | hatch 10 (max 15) | coats: bourbon_red_hen, bourbon_red_tom ===== -->
-		<subType subType="TURKEY_BOURBON_RED" fillTypeName="TURKEY_BOURBON_RED" gender="female" minWeight="0.056" targetWeight="8.2" maxWeight="11.35" breed="BOURBON_RED_TURKEY">
+		<subType subType="TURKEY_BOURBON_RED" fillTypeName="TURKEY_BOURBON_RED" gender="female" minWeight="0.056" targetWeight="8.2" maxWeight="15.38" breed="BOURBON_RED_TURKEY">
+			<valueAnchor meat="18" herd="95"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyBourbonRedPoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_bourbon_red_turkey</description>
@@ -1419,6 +1525,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.4" value="0.06"/><key ageMonth="2.8" value="0.22"/><key ageMonth="4.2" value="0.45"/><key ageMonth="5.6" value="0.7"/><key ageMonth="7" value="0.88"/><key ageMonth="8.4" value="0.95"/><key ageMonth="11.2" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="8.5"/><key ageMonth="7" value="83"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="5"/><key ageMonth="7" value="60"/></sellPrice>
@@ -1432,7 +1539,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="0.84"/><key ageMonth="10" value="2.79"/><key ageMonth="18" value="2.79"/><key ageMonth="30" value="1.95"/><key ageMonth="60" value="1.12"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="TOM_BOURBON_RED" fillTypeName="TOM_BOURBON_RED" gender="male" minWeight="0.062" targetWeight="15.0" maxWeight="19.41" breed="BOURBON_RED_TURKEY">
+		<subType subType="TOM_BOURBON_RED" fillTypeName="TOM_BOURBON_RED" gender="male" minWeight="0.062" targetWeight="15.0" maxWeight="28.45" breed="BOURBON_RED_TURKEY">
+			<valueHerd maleHerdScale="114"/>
+			<valueAnchor meat="38"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyBourbonRedPoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_bourbon_red_turkey</description>
@@ -1449,6 +1558,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.4" value="0.06"/><key ageMonth="2.8" value="0.22"/><key ageMonth="4.2" value="0.45"/><key ageMonth="5.6" value="0.7"/><key ageMonth="7" value="0.88"/><key ageMonth="8.4" value="0.95"/><key ageMonth="11.2" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="10"/><key ageMonth="7" value="99"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="6.5"/><key ageMonth="7" value="82"/></sellPrice>
@@ -1463,7 +1573,8 @@
 		</subType>
 
 		<!-- ===== Narragansett Turkey | turkey, table | hen 8.2 kg, tom 15 kg | 90 eggs a year | hatch 10 (max 15) | coats: narragansett_hen, narragansett_tom ===== -->
-		<subType subType="TURKEY_NARRAGANSETT" fillTypeName="TURKEY_NARRAGANSETT" gender="female" minWeight="0.056" targetWeight="8.2" maxWeight="11.35" breed="NARRAGANSETT_TURKEY">
+		<subType subType="TURKEY_NARRAGANSETT" fillTypeName="TURKEY_NARRAGANSETT" gender="female" minWeight="0.056" targetWeight="8.2" maxWeight="15.38" breed="NARRAGANSETT_TURKEY">
+			<valueAnchor meat="18" herd="95"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyNarragansettPoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_narragansett_turkey</description>
@@ -1483,6 +1594,7 @@
 				</visual>
 			</visuals>
 			<reproduction minAgeMonth="7" durationMonth="2" minHealthFactor="0.75"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.4" value="0.06"/><key ageMonth="2.8" value="0.22"/><key ageMonth="4.2" value="0.45"/><key ageMonth="5.6" value="0.7"/><key ageMonth="7" value="0.88"/><key ageMonth="8.4" value="0.95"/><key ageMonth="11.2" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="8.5"/><key ageMonth="7" value="83"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="5"/><key ageMonth="7" value="60"/></sellPrice>
@@ -1496,7 +1608,9 @@
 				<pallets fillType="EGG"><key ageMonth="0" value="0"/><key ageMonth="7" value="0"/><key ageMonth="7" value="0.75"/><key ageMonth="10" value="2.51"/><key ageMonth="18" value="2.51"/><key ageMonth="30" value="1.76"/><key ageMonth="60" value="1.0"/><key ageMonth="72" value="0"/></pallets>
 			</output>
 		</subType>
-		<subType subType="TOM_NARRAGANSETT" fillTypeName="TOM_NARRAGANSETT" gender="male" minWeight="0.062" targetWeight="15.0" maxWeight="19.41" breed="NARRAGANSETT_TURKEY">
+		<subType subType="TOM_NARRAGANSETT" fillTypeName="TOM_NARRAGANSETT" gender="male" minWeight="0.062" targetWeight="15.0" maxWeight="28.45" breed="NARRAGANSETT_TURKEY">
+			<valueHerd maleHerdScale="114"/>
+			<valueAnchor meat="38"/>
 			<visuals>
 				<visual minAge="0" visualAnimalIndex="29" image="store/turkeyNarragansettPoult.dds" canBeBought="true"><!-- poult -->
 					<description>$l10n_chickenbreed_desc_narragansett_turkey</description>
@@ -1513,6 +1627,7 @@
 				</visual>
 			</visuals>
 			<reproduction supported="false" minAgeMonth="7"/>
+			<growth><key ageMonth="0" value="0"/><key ageMonth="1.4" value="0.06"/><key ageMonth="2.8" value="0.22"/><key ageMonth="4.2" value="0.45"/><key ageMonth="5.6" value="0.7"/><key ageMonth="7" value="0.88"/><key ageMonth="8.4" value="0.95"/><key ageMonth="11.2" value="1"/></growth>
 			<health increasePerHour="10" decreasePerHour="8" thresholdFactor="0.2"/>
 			<buyPrice><key ageMonth="0" value="10"/><key ageMonth="7" value="99"/></buyPrice>
 			<sellPrice><key ageMonth="0" value="6.5"/><key ageMonth="7" value="82"/></sellPrice>

@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.3.1.0
+
+### Changed
+- **Prices for RLRM 1.5.** RLRM 1.5 values each bird on its meat and on its worth as breeding stock, or a hen on
+  her eggs, instead of reading the price off a list by age. Every breed in the pack now has its own values,
+  worked out the way RLRM prices its own chicken:
+  - Meat follows RLRM's chicken a kg (2 for its hen at 6 months), times the breed's factor. Ducks fetch twice a
+    chicken's price a kg, turkeys 2½ times and geese 4 times.
+  - Breeding stock keeps its old price next to RLRM's own hen (34): from 21 for a Hybrid Brown Layer hen and 61
+    for a Light Brahma hen to 79 for an Embden goose and 125 for a Broad Breasted White turkey hen. Roosters,
+    drakes, ganders and toms are valued as breeding stock too, as RLRM's rooster is.
+  - A laying hen sells for a year of her eggs when that is worth more, as the Hybrid Brown Layer and the Khaki
+    Campbell do.
+- **Growth curves.** Chicks grow on RLRM 1.5's chicken growth curves, fast at first, instead of in a straight
+  line: sooner for the breeds that lay early and later for the heavy ones. Ducklings, goslings and poults grow at
+  their kind's own pace, and the heritage turkeys and the Rouen more slowly.
+- **Heaviest weights** follow RLRM 1.5's chicken: a bird can reach about 1.9 times its grown weight.
+- **Needs RLRM 1.5** (1.5.0.0 or newer) for these prices. With an older RLRM they won't match the README tables.
+- After updating, refresh the animal dealer so its stock is made on the new growth curves.
+
+### Fixed
+- **Insemination keeps to each kind.** RLRM's semen dealer sells drake, gander and tom straws next to the
+  roosters', and RLRM let any of them inseminate any bird in the coop: a duck could take a rooster's straw, or a
+  hen a gander's. Now a duck takes only a drake's straw, a goose a gander's and a turkey a tom's, as in natural
+  breeding. Any other straw is refused with RLRM's "same species" message.
+- The README no longer says a gander fathers young until 10. RLRM gives every bird in the coop a chicken's lifespan,
+  so very few live past 6.
+
 ## 0.3.0.1
 
 ### Fixed
