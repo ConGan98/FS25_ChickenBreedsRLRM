@@ -51,51 +51,51 @@
 		<text name="chickenbreed_desc_bourbon_red_turkey" text="Старинная порода из Кентукки, каштаново-красная с белыми крыльями и хвостом - спокойная, хорошо пасётся, ценится за вкус. Несёт около 100 крупных яиц в год. Выводки около 10 индюшат (до 15)."/>
 		<text name="chickenbreed_desc_narragansett_turkey" text="Старинная порода с Род-Айленда в стально-серых, чёрных и белых тонах - спокойная, хорошая несушка и заботливая мать. Несёт около 90 крупных яиц в год. Выводки около 10 индюшат (до 15)."/>
 		<!-- Fill type titles: CHICKEN_* = hen, ROOSTER_* = rooster, then the ducks', geese's and turkeys' -->
-		<text name="fillType_chicken_hybrid_brown" text="Курица Коричневый яичный кросс"/>
-		<text name="fillType_rooster_hybrid_brown" text="Петух Коричневый яичный кросс"/>
-		<text name="fillType_chicken_leghorn" text="Курица Белый леггорн"/>
-		<text name="fillType_rooster_leghorn" text="Петух Белый леггорн"/>
-		<text name="fillType_chicken_rhode_island_red" text="Курица Род-айленд"/>
-		<text name="fillType_rooster_rhode_island_red" text="Петух Род-айленд"/>
-		<text name="fillType_chicken_australorp" text="Курица Австралорп"/>
-		<text name="fillType_rooster_australorp" text="Петух Австралорп"/>
-		<text name="fillType_chicken_light_sussex" text="Курица Суссекс колумбийский"/>
-		<text name="fillType_rooster_light_sussex" text="Петух Суссекс колумбийский"/>
-		<text name="fillType_chicken_buff_orpington" text="Курица Орпингтон палевый"/>
-		<text name="fillType_rooster_buff_orpington" text="Петух Орпингтон палевый"/>
-		<text name="fillType_chicken_barred_rock" text="Курица Плимутрок полосатый"/>
-		<text name="fillType_rooster_barred_rock" text="Петух Плимутрок полосатый"/>
-		<text name="fillType_chicken_cuckoo_marans" text="Курица Маран кукушечный"/>
-		<text name="fillType_rooster_cuckoo_marans" text="Петух Маран кукушечный"/>
-		<text name="fillType_chicken_light_brahma" text="Курица Брама светлая"/>
-		<text name="fillType_rooster_light_brahma" text="Петух Брама светлая"/>
-		<text name="fillType_chicken_silver_laced_wyandotte" text="Курица Виандот серебристый"/>
-		<text name="fillType_rooster_silver_laced_wyandotte" text="Петух Виандот серебристый"/>
-		<text name="fillType_chicken_pekin" text="Курица Пекинская бентамка"/>
-		<text name="fillType_rooster_pekin" text="Петух Пекинская бентамка"/>
+		<text name="fillType_chicken_hybrid_brown" text="Коричневый яичный кросс курица"/>
+		<text name="fillType_rooster_hybrid_brown" text="Коричневый яичный кросс петух"/>
+		<text name="fillType_chicken_leghorn" text="Белый леггорн курица"/>
+		<text name="fillType_rooster_leghorn" text="Белый леггорн петух"/>
+		<text name="fillType_chicken_rhode_island_red" text="Род-айленд курица"/>
+		<text name="fillType_rooster_rhode_island_red" text="Род-айленд петух"/>
+		<text name="fillType_chicken_australorp" text="Австралорп курица"/>
+		<text name="fillType_rooster_australorp" text="Австралорп петух"/>
+		<text name="fillType_chicken_light_sussex" text="Суссекс колумбийская курица"/>
+		<text name="fillType_rooster_light_sussex" text="Суссекс колумбийский петух"/>
+		<text name="fillType_chicken_buff_orpington" text="Орпингтон палевая курица"/>
+		<text name="fillType_rooster_buff_orpington" text="Орпингтон палевый петух"/>
+		<text name="fillType_chicken_barred_rock" text="Плимутрок полосатая курица"/>
+		<text name="fillType_rooster_barred_rock" text="Плимутрок полосатый петух"/>
+		<text name="fillType_chicken_cuckoo_marans" text="Маран кукушечная курица"/>
+		<text name="fillType_rooster_cuckoo_marans" text="Маран кукушечный петух"/>
+		<text name="fillType_chicken_light_brahma" text="Брама светлая курица"/>
+		<text name="fillType_rooster_light_brahma" text="Брама светлый петух"/>
+		<text name="fillType_chicken_silver_laced_wyandotte" text="Виандот серебристая курица"/>
+		<text name="fillType_rooster_silver_laced_wyandotte" text="Виандот серебристый петух"/>
+		<text name="fillType_chicken_pekin" text="Пекинская бентамка курица"/>
+		<text name="fillType_rooster_pekin" text="Пекинский бентамка петух"/>
 		<text name="fillType_duck_pekin" text="Пекинская утка"/>
 		<text name="fillType_drake_pekin" text="Пекинский селезень"/>
-		<text name="fillType_duck_khaki_campbell" text="Утка хаки-кэмпбелл"/>
-		<text name="fillType_drake_khaki_campbell" text="Селезень хаки-кэмпбелл"/>
+		<text name="fillType_duck_khaki_campbell" text="Хаки-кэмпбелл утка"/>
+		<text name="fillType_drake_khaki_campbell" text="Хаки-кэмпбелл селезень"/>
 		<text name="fillType_duck_rouen" text="Руанская утка"/>
 		<text name="fillType_drake_rouen" text="Руанский селезень"/>
-		<text name="fillType_duck_cayuga" text="Утка кайюга"/>
-		<text name="fillType_drake_cayuga" text="Селезень кайюга"/>
+		<text name="fillType_duck_cayuga" text="Кайюга утка"/>
+		<text name="fillType_drake_cayuga" text="Кайюга селезень"/>
 		<text name="fillType_goose_embden" text="Эмденская гусыня"/>
 		<text name="fillType_gander_embden" text="Эмденский гусак"/>
 		<text name="fillType_goose_toulouse" text="Тулузская гусыня"/>
 		<text name="fillType_gander_toulouse" text="Тулузский гусак"/>
 		<text name="fillType_goose_chinese" text="Китайская гусыня"/>
 		<text name="fillType_gander_chinese" text="Китайский гусак"/>
-		<text name="fillType_goose_pilgrim" text="Гусыня пилигрим"/>
-		<text name="fillType_gander_pilgrim" text="Гусак пилигрим"/>
+		<text name="fillType_goose_pilgrim" text="Пилигрим гусыня"/>
+		<text name="fillType_gander_pilgrim" text="Пилигрим гусак"/>
 		<text name="fillType_turkey_broad_breasted_white" text="Белая широкогрудая индейка"/>
 		<text name="fillType_tom_broad_breasted_white" text="Белый широкогрудый индюк"/>
 		<text name="fillType_turkey_bronze" text="Бронзовая индейка"/>
 		<text name="fillType_tom_bronze" text="Бронзовый индюк"/>
-		<text name="fillType_turkey_bourbon_red" text="Индейка бурбон ред"/>
-		<text name="fillType_tom_bourbon_red" text="Индюк бурбон ред"/>
-		<text name="fillType_turkey_narragansett" text="Индейка наррагансетт"/>
-		<text name="fillType_tom_narragansett" text="Индюк наррагансетт"/>
+		<text name="fillType_turkey_bourbon_red" text="Бурбон ред индейка"/>
+		<text name="fillType_tom_bourbon_red" text="Бурбон ред индюк"/>
+		<text name="fillType_turkey_narragansett" text="Наррагансетт индейка"/>
+		<text name="fillType_tom_narragansett" text="Наррагансетт индюк"/>
 	</texts>
 </l10n>
